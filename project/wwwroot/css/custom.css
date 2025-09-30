@@ -1,0 +1,97 @@
+﻿.content-wrapper {
+    background-color: #ffd8e8 !important; 
+}
+.main-footer, .main-header, .main-sidebar, .card-header, .card-body {
+    background-color: #111111 !important;
+    color: #ffd8e8 !important;
+    border-bottom: 1px solid #ffd8e8;
+}
+
+.nav-link, .brand-link {
+    color: #ffd8e8 !important;
+}
+.login-page {
+    background-color: #ffd8e8 !important; 
+}
+.login-card-body, .input-group, .input-group-text {
+    color: #ffd8e8 !important;
+
+}
+
+.btn-login {
+    background-color: #ff4d88; 
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px; 
+    padding: 10px 20px; 
+    transition: 0.3s;
+}
+
+    .btn-login:hover {
+        background-color: #e6005c; 
+    }
+.profile-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+    background-color: #ffd8e8; 
+}
+
+
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: #111; 
+    flex-shrink: 0;
+}
+
+/* Info profile */
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+/* Card */
+.profile-card {
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+    /* Judul dalam card */
+    .profile-card h3 {
+        margin: 0;
+        text-transform: lowercase;
+    }
+
+    .profile-card i {
+        color: #ff4081; 
+        margin-right: 10px;
+    }
+    .btn-edit {
+    background-color: #ff4081;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    align-self: flex-start;
+    font-weight: bold;
+}
+.btn-edit:hover {
+    background-color: #e23370;
+}
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
